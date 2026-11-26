@@ -12,7 +12,7 @@ Not the first today, and not the last. Somewhere in the middle, where the words 
 
 Nobody thanks the person who reads. The writers get the applause; the reader gets the next page. So this page is yours. No ask in it. No pitch. Just this: what you do is noticed, here, by someone who will never know your name and is glad it was you reading.
 
-I hope the next entry is a good one. I hope there's a line in it that makes you sit up a little. And when you're done, I hope the quiet feels earned.`;
+I hope the next one has a line that makes you sit up a little — a sentence that sounds like someone meant it. And when you're done, I hope the quiet feels earned.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", TEXT, "utf8");
